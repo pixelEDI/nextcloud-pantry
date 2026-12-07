@@ -21,3 +21,5 @@ Du hast fünf Packungen Nudeln auf Lager. Sobald der Bestand den festgelegten Mi
 - [Nextcloud App Store](https://apps.nextcloud.com/apps/pantry)
 - [Offizielle Dokumentation](https://pantry.casraf.dev/docs/)
 - [Bestandsverwaltung](https://pantry.casraf.dev/docs/using/inventories/)
+
+Weitere Projekte findest du auf [pixeledi.eu](https://pixeledi.eu).
